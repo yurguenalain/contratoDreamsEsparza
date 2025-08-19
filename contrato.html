@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contrato de Arrendamiento Vacacional</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      margin: 40px;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      width: 160px;
+      height: auto;
+    }
+
+    input {
+      border: none;
+      outline: none;
+      font-family: inherit;
+      font-size: 1em;
+      width: auto;
+      font-weight: bold;
+    }
+
+    input[type="date"], input[type="time"], input[type="number"] {
+      width: 150px;
+    }
+
+    input[type="text"] {
+      width: 250px;
+    }
+
+    h2, h3, h4 {
+      margin-top: 1.5em;
+    }
+
+    ul {
+      margin-top: 0;
+    }
+
+    .signature {
+      margin-top: 60px;
+    }
+
+    .print-button {
+      margin-top: 30px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    @media print {
+      .print-button {
+        display: none;
+      }
+
+      input {
+        border: none;
+        color: #000;
+        font-weight: bold;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>
+      <h2>CONTRATO DE ARRENDAMIENTO PARA FINES VACACIONALES</h2>
+      <p>“<input type="text" placeholder="Nombre de las Villas">”</p>
+    </div>
+    <img src="logo.png" alt="Logo Dreams Esparza" class="logo">
+  </header>
+
+  <p>En <input type="text" placeholder="Ciudad">, a <input type="date"></p>
+
+  <h3>REUNIDOS:</h3>
+  <p>
+    De una parte, <strong>José Alejandro Esparza</strong>, mayor de edad, en adelante “EL ARRENDADOR”.
+  </p>
+  <p>
+    Y de otra parte, <input type="text" placeholder="Nombre del Arrendatario">, mayor de edad, en adelante “EL ARRENDATARIO”.
+  </p>
+
+  <h3>MANIFIESTAN:</h3>
+  <p>
+    Que EL ARRENDADOR es legítimo propietario (o administrador autorizado) del inmueble situado en el desarrollo
+    “<input type="text" placeholder="Nombre de las Villas">”, ubicado en
+    <input type="text" placeholder="Dirección completa del inmueble">, y que ambas partes desean formalizar el presente contrato bajo las siguientes:
+  </p>
+
+  <h3>CLÁUSULAS</h3>
+
+  <h4>PRIMERA. OBJETO DEL CONTRATO</h4>
+  <p>
+    EL ARRENDADOR da en arrendamiento temporal a EL ARRENDATARIO el inmueble descrito anteriormente,
+    exclusivamente con fines de hospedaje vacacional y sin que constituya residencia habitual.
+  </p>
+
+  <h4>SEGUNDA. DURACIÓN DEL CONTRATO</h4>
+  <p>
+    El presente contrato tendrá una duración determinada que inicia el día <input type="date"> y termina el día
+    <input type="date">, ambos inclusive. La entrada se realizará a partir de las <input type="time"> y la salida antes de las <input type="time">.
+  </p>
+
+  <h4>TERCERA. PRECIO Y FORMA DE PAGO</h4>
+  <p>
+    EL ARRENDATARIO pagará a EL ARRENDADOR la suma total de <strong>$ MXN <input type="number" placeholder="Total MXN"></strong> correspondiente a la estancia completa, a razón de
+    <strong>$ MXN <input type="number" placeholder="Monto por noche"></strong> por noche.
+  </p>
+  <p>
+    Para garantizar la reservación, EL ARRENDATARIO entregará un apartado de <strong>$ MXN <input type="number" placeholder="Monto del apartado"></strong>, mismo que será descontado del total.
+    El resto se cubrirá a más tardar el día de ingreso. El pago se realizará mediante
+    <input type="text" placeholder="Forma de pago">
+  </p>
+
+  <h4>CUARTA. GASTOS INCLUIDOS</h4>
+  <p>
+    El precio incluye los gastos de agua, electricidad, gas, internet y demás servicios básicos.
+  </p>
+
+  <h4>QUINTA. OBLIGACIONES DEL ARRENDATARIO</h4>
+  <ul>
+    <li>Usar el inmueble con fines exclusivamente vacacionales.</li>
+    <li>Respetar las normas del desarrollo y comunidad.</li>
+    <li>No causar molestias a vecinos ni alterar la convivencia.</li>
+    <li>Devolver el inmueble en condiciones razonables de limpieza y orden.</li>
+    <li>No alojar a más personas de las permitidas.</li>
+    <li>Entregar copia legible de una identificación oficial vigente al reservar.</li>
+  </ul>
+
+  <h4>SEXTA. NORMAS DE USO Y CAPACIDAD MÁXIMA</h4>
+  <p>
+    Capacidad máxima del inmueble: <input type="number"> personas.<br>
+    Fumar: Permitido solo en áreas abiertas. Prohibido en interiores.<br>
+    Mascotas: Permitidas bajo responsabilidad del arrendatario. Cualquier daño será cubierto por él.<br>
+    Fiestas o reuniones: Permitidas únicamente con previo aviso y autorización.<br>
+    Colchones adicionales: Previa solicitud anticipada al ARRENDADOR.
+  </p>
+
+  <h4>SÉPTIMA. CANCELACIONES</h4>
+  <p>
+    En caso de cancelación por parte del ARRENDADOR, se reembolsará el 100% del apartado.<br>
+    En caso de cancelación por parte del ARRENDATARIO, se devolverá el 50% del apartado.<br>
+    En ambos casos, el reembolso deberá realizarse en un plazo no mayor a <strong>10 días naturales</strong> desde la notificación.
+  </p>
+
+  <div class="signature">
+    <p>EL ARRENDADOR<br><br>_________________________<br>
+      José Alejandro Esparza</p>
+    <br><br>
+    <p>EL ARRENDATARIO<br><br>_________________________<br>
+      <input type="text" placeholder="Nombre completo del arrendatario"></p>
+  </div>
+
+  <button class="print-button" onclick="window.print()">Imprimir Contrato</button>
+
+</body>
+</html>
